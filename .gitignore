@@ -1,0 +1,28 @@
+# Dev-C++ Project Files
+*.layout
+*.depend
+*.o
+*.obj
+*.exe
+*.a
+
+# Build artifacts
+*.out
+*.so
+*.dylib
+*.dll
+
+# Debug/Release folders (if you use them)
+Debug/
+Release/
+
+# Compiler/Temporary files
+*.log
+*.tmp
+*.bak
+*.d
+*.i
+
+# OS specific files
+.DS_Store
+Thumbs.db
